@@ -1,6 +1,6 @@
 # Athlete Injury Risk Analytics
 
-**A data-driven study of how training workload, sleep, and fatigue relate to injury risk, built with SQL, C++, and statistical analysis.**
+**A data-driven study of how training workload, sleep, and fatigue relate to injury risk. Statistical analysis using SQL and C++**
 
 ![C++](https://img.shields.io/badge/C%2B%2B-17-blue) ![SQL](https://img.shields.io/badge/SQL-analysis-orange) ![Domain](https://img.shields.io/badge/domain-sports%20analytics-green) ![Data](https://img.shields.io/badge/data-synthetic-lightgrey)
 
@@ -30,7 +30,7 @@
 
 | | |
 |---|---|
-| **Goal** | Identify which monitoring variables are most associated with injury, and flag athletes who should be prioritised for injury-prevention work |
+| **Goal** | Identify which monitoring variables are most associated with injury and flag athletes who should be prioritised for injury-prevention work |
 | **Data** | Synthetic longitudinal monitoring data: 150 athletes, 24 weeks each, 3,600 weekly records |
 | **Tools** | SQL (MySQL), C++17, Pearson correlation, descriptive statistics, feature engineering, composite risk scoring |
 | **Approach** | SQL is used for exploratory, question-driven analysis (12 sections); C++ is used for statistical computation and risk scoring. The overlapping calculations are cross-checked and the two tools are compared |
@@ -127,7 +127,7 @@ Raw CSV data  →  Load & validate  →  Descriptive stats  →  Feature enginee
 5. **Risk scoring** using a weighted composite of the strongest risk factors.
 6. **High-risk identification** by ranking athletes on their scores.
 
-### Two tools, two roles
+### Tools used
 
 | Tool | Role in this project |
 |---|---|
@@ -206,7 +206,7 @@ Results are written to `cpp_analysis_results.txt`.
 
 ## SQL Analysis
 
-All queries are in `analysis.sql` (MySQL syntax) and are organised into 12 sections, each starting with a plain-English research question.
+All queries are in `analysis.sql` (MySQL syntax) and are organised into 12 sections, each starting with a research question.
 
 | # | Section | Research question |
 |---|---|---|
@@ -288,7 +288,7 @@ Weekly injury rates fluctuate between roughly 8% and 19% with no clear upward or
 
 ## SQL vs C++ Comparison
 
-### Where the two tools overlap: results agreement
+### Where results are the same
 
 | Metric | SQL result | C++ result | Match? |
 |---|---|---|---|
@@ -318,7 +318,7 @@ Where both tools compute the same quantity, they agree exactly.
 
 ### Takeaway
 
-SQL is the faster way to **explore** the data and answer stakeholder-style questions, while C++ gives more control for **statistics and scoring logic**. They are complementary: SQL to find where the signal is, C++ to quantify and combine it. *(Edit this paragraph with your own conclusion and any timing or lines-of-code measurements you take.)*
+SQL is the faster way to **explore** the data and answer stakeholder-style questions, while C++ gives more control for **statistics and scoring logic**. They are complementary: SQL to find where the signal is, C++ to quantify and combine it.
 
 ---
 
@@ -373,11 +373,13 @@ FIELDS TERMINATED BY ',' IGNORE 1 LINES;
 ```
 
 You can also use your tool's import wizard (MySQL Workbench, DBeaver, etc.). Other engines (PostgreSQL, SQLite) will need small syntax changes.
+
 ---
 
 ## Learning Guide
 
-This project is designed to be read, run, and extended. If you are learning, here is a suggested path:
+This project is designed to be read, run, and extended. Use analysis.sql and analysis.cpp files.
+Here is a suggested learning guide for this repository, :
 
 | Step | Concept | Where to look |
 |---|---|---|
@@ -459,25 +461,10 @@ Sports analytics | SQL | C++ | Data analysis
 
 - GitHub: *https://github.com/NatashaGicheha-1?tab=repositories*
 - Email: *natasha.learning.journey@gmail.com*
-- LinkedIn: *[add link]*
+- LinkedIn: 
 -  Tiktok:
 - Substack
 
 If you found this project useful, please ⭐ the repository. Feedback and suggestions are welcome.
 
----
 
-*Data in this repository is entirely synthetic and generated for educational and portfolio purposes.*
-
-
-
-
-
-
-
-
-
-
-
-
-*Data in this repository is entirely synthetic and generated for educational and portfolio purposes.*
