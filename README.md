@@ -25,18 +25,19 @@
 15. [Author & Contact](#author--contact)
 
 ---
+# Project at a Glance
 
-## Project at a Glance
-
-| | |
+| Section | Description |
 |---|---|
-| **Goal** | Identify which monitoring variables are most associated with injury and flag athletes who should be prioritised for injury-prevention work |
-| **Data** | Synthetic longitudinal monitoring data: 150 athletes, 24 weeks each, 3,600 weekly records |
-| **Tools** | SQL (MySQL), C++17, Pearson correlation, descriptive statistics, feature engineering, composite risk scoring |
-| **Approach** | SQL is used for exploratory, question-driven analysis (12 sections); C++ is used for statistical computation and risk scoring. The overlapping calculations are cross-checked and the two tools are compared |
-| **Outcome** | Injury rates jump sharply at high fatigue (26% vs 2% at low), high training load (23% vs 5%), and short sleep (22% vs 7%). A weighted risk score is designed to rank athletes |
+| **Goal** | Find out which athlete monitoring factors are most linked to injuries and identify athletes who may need extra attention. |
+| **Data** | Synthetic data covering 150 athletes over 24 weeks, giving a total of 3,600 weekly records. |
+| **Tools** | SQL (MySQL), C++17, Pearson correlation, summary statistics, feature engineering, and risk scoring. |
+| **Approach** | SQL is used to explore and analyse the data through 12 sections. C++ is used to perform calculations and assign injury risk scores. Both tools are used to check and compare results. |
+| **Outcome** | Injury rates are much higher when athletes have high fatigue (26% vs 2%), heavy training loads (23% vs 5%), and short sleep (22% vs 7%). A risk score is created to rank athletes according to their injury risk. |
 
-**In one sentence:** This project shows how raw athlete monitoring data can be turned into a transparent, explainable injury-risk model, and how the choice of tool (SQL vs C++) shapes the workflow.
+### In One Sentence
+
+This project shows how athlete monitoring data can be used to identify injury risks, rank athletes according to their risk levels, and compare how SQL and C++ can be used to analyse the same data.
 
 ---
 
