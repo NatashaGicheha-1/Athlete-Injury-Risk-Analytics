@@ -1,6 +1,6 @@
-# Before the Body Breaks
+<img width="1200" height="600" alt="Before the Body Breaks_ Injury Risk" src="https://github.com/user-attachments/assets/5c6ab877-27ea-49d9-a9cf-25116ab7ef40" />
 
-## Where Workload, Sleep and Fatigue Tip Into Injury: An SQL and C++ Study of 3,600 Athlete-Weeks
+## Where Workload, Sleep and Fatigue Tip Into Injury: An SQL and C++ Study of 3,600 Athletes during 24 Weeks
 
 **Natasha Gicheha** | Data Science and Analytics | December 2026
 
@@ -82,17 +82,17 @@ This closeness has benefits and costs. It gives me motivation and a practitioner
 
 Quantifying training load starts with a simple idea: effort has two dimensions, how long and how hard. Foster et al. (2001) formalised this with the session rating of perceived exertion (session-RPE), multiplying perceived intensity by session duration. The load measure in this study follows the same logic, multiplying weekly training hours by RPE. Impellizzeri et al. (2019) note that such measures capture internal load, the athlete’s response, and should not be confused with external load such as distance covered or weight lifted.
 
-The most influential use of load in injury prediction is the acute:chronic workload ratio (ACWR), which compares recent load with the load an athlete is accustomed to. Gabbett (2016) described a training–injury prevention paradox: well-conditioned athletes with high chronic loads can tolerate demanding training, whereas sudden spikes are dangerous. Hulin et al. (2016) found in elite rugby league that high ratios were associated with injury while high chronic load appeared protective, and Windt and Gabbett (2017) proposed a workload–injury aetiology model linking load to injury through athlete tolerance.
+The most influential use of load in injury prediction is the Acute Chronic Workload Ratio (ACWR), which compares recent load with the load an athlete is accustomed to. Gabbett (2016) described a training–injury prevention paradox: well-conditioned athletes with high chronic loads can tolerate demanding training, whereas sudden spikes are dangerous. Hulin et al. (2016) found in elite rugby league that high ratios were associated with injury while high chronic load appeared protective and Windt and Gabbett (2017) proposed a workload–injury aetiology model linking load to injury through athlete tolerance.
 
-The ACWR has since drawn vigorous criticism. Impellizzeri et al. (2020a) argue that ratios carry statistical problems and that using them to recommend training changes presumes a causal effect that has not been shown. A companion paper catalogues conceptual and methodological pitfalls in training load–injury research (Impellizzeri et al., 2020b), and a further study questions the role of chronic load inside the ratio (Impellizzeri et al., 2021). Zouhal et al. (2021) summarise the field as controversial and in need of further evidence. The lesson I draw is not that workload is irrelevant, but that how exposure variables are constructed and categorised matters enormously.
+The ACWR has since drawn vigorous criticism. Impellizzeri et al. (2020a) argue that ratios carry statistical problems and that using them to recommend training changes presumes a causal effect that has not been shown. A companion paper catalogues conceptual and methodological pitfalls in training load–injury research (Impellizzeri et al., 2020b) and a further study questions the role of chronic load inside the ratio (Impellizzeri et al., 2021). Zouhal et al. (2021) summarise the field as controversial and in need of further evidence. From this I have learnt how exposure variables are constructed and categorised matters enormously.
 
 ### 3.2 Sleep
 
-Sleep is a plausible modifiable risk factor. In a survey of 112 adolescent athletes, Milewski et al. (2014) found that those sleeping fewer than eight hours on average were about 1.7 times as likely to have been injured as those sleeping eight or more, and sleep was among the strongest independent predictors alongside school grade. von Rosen et al. (2017) reported that too little sleep, together with an unhealthy diet, was associated with a higher risk of new injury in adolescent elite athletes. Both studies involve adolescents and largely self-reported data, so generalising to adults requires caution.
+Sleep is a plausible modifiable risk factor causing injuries among athletes. In a survey of 112 adolescent athletes, Milewski et al. (2014) found that those sleeping fewer than eight hours on average were about 1.7 times likely to be injured as those sleeping eight or more. Sleep was among the strongest independent predictors leading to injury alongside school grade. von Rosen et al. (2017) reported that too little sleep, together with an unhealthy diet, was associated with a higher risk of new injury in adolescent elite athletes. Both studies involve adolescents and largely self-reported data, so generalising to adults requires caution.
 
 ### 3.3 Fatigue and subjective monitoring
 
-In a systematic review, Saw et al. (2016) concluded that self-reported measures reflect the training response more sensitively and consistently than many commonly used objective markers. This supports including a subjective fatigue score alongside physiological measures. The consensus statement by Bourdon et al. (2017) likewise emphasises combining several monitoring measures rather than relying on one.
+In a systematic review, Saw et al. (2016) concluded that self-reported measures reflect the training response more sensitively and consistently than many commonly used objective markers. This supports including a subjective fatigue score alongside physiological measures. The consensus statement by Bourdon et al. (2017) likewise emphasizes combining several monitoring measures rather than relying on one.
 
 ### 3.4 Injury as a multifactorial outcome
 
