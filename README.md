@@ -1,8 +1,8 @@
 # Athlete Injury Risk Analytics
 
-**A data-driven study of how training workload, sleep, and fatigue relate to injury risk. Statistical analysis using SQL and C++**
+<img width="1200" height="600" alt="Before the Body Breaks_ Injury Risk" src="https://github.com/user-attachments/assets/ef5247d4-e0ad-4cde-a19c-e1483373d493" />
 
-![C++](https://img.shields.io/badge/C%2B%2B-17-blue) ![SQL](https://img.shields.io/badge/SQL-analysis-orange) ![Domain](https://img.shields.io/badge/domain-sports%20analytics-green) ![Data](https://img.shields.io/badge/data-synthetic-lightgrey)
+**A data-driven study of how training workload, sleep, and fatigue relate to injury risk. Statistical analysis using SQL and C++**
 
 ---
 
